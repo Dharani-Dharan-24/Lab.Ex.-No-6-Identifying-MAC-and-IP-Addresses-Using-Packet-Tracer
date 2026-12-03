@@ -10,6 +10,8 @@ ________________________________________
 •	PCs, switches, router, hub, and wireless access point (as per given setup)<br>
 ________________________________________
 # Network Topology Diagram
+<img width="1906" height="1022" alt="image" src="https://github.com/user-attachments/assets/ba499ea1-9131-44e9-b679-d8f87b3680c2" />
+
 # Description:
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
@@ -49,8 +51,15 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
+
+<img width="1920" height="1027" alt="1" src="https://github.com/user-attachments/assets/92e838a2-aa51-41b9-b21d-027e149f6021" />
+
 •	PDU details for remote communication<br>
+<img width="1918" height="1007" alt="2" src="https://github.com/user-attachments/assets/716d7066-43d1-4347-9c21-f8fc52d756de" />
+
 •	Tables showing MAC/IP changes through each device<br>
+<img width="1918" height="1017" alt="4" src="https://github.com/user-attachments/assets/8bba9caa-2c1d-41ca-baf3-f5c4979a3132" />
+
 ________________________________________
 # Result
 Successfully captured and analyzed MAC and IP addresses for both local and remote communications. Verified that MAC addresses change at each hop while IP addresses remain constant from source to destination.
